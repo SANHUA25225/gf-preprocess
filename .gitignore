@@ -1,4 +1,28 @@
+# 数据（原始影像 / 矢量化成果 / 表格）
+*.tif
+*.tiff
+*.img
+*.dat
+*.hdr
+*.shp
+*.shx
+*.dbf
+*.prj
+*.gpkg
+*.xlsx
+*.doc
+*.docx
+*.pdf
+
+# 环境与缓存
 __pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+
+# ENVI / 系统临时文件
 *.enp
 *.ovr
 .DS_Store
+Thumbs.db
